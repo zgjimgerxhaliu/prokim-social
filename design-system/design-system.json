@@ -1,0 +1,56 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-06T20:45:00Z"
+  },
+  "title": "Inxhiniering Prokim",
+  "namespace": "Prokim",
+  "libraries": [],
+  "sections": {},
+  "groups": [
+    "Logos"
+  ],
+  "assetGroups": {
+    "Logos": {
+      "name": "Logos",
+      "tile": "l",
+      "order": [
+        "prokim-mark-ink.svg",
+        "prokim-mark-paper.svg",
+        "prokim-mark-kraft.svg"
+      ],
+      "files": {
+        "prokim-mark-ink.svg": {
+          "name": "prokim-mark-ink.svg",
+          "blob": "9c34f2463bb39831377d27c59972709c",
+          "size": 5608,
+          "type": "image/svg+xml"
+        },
+        "prokim-mark-paper.svg": {
+          "name": "prokim-mark-paper.svg",
+          "blob": "025aef8838bb3e31f0b02f614b69d8e1",
+          "size": 5608,
+          "type": "image/svg+xml"
+        },
+        "prokim-mark-kraft.svg": {
+          "name": "prokim-mark-kraft.svg",
+          "blob": "dec992027d356fb1b148d83a380bc23c",
+          "size": 5608,
+          "type": "image/svg+xml"
+        }
+      }
+    }
+  },
+  "blobs": {},
+  "docs": {
+    "sections": []
+  },
+  "lastChange": {
+    "by": "Zgjim",
+    "at": "2026-12-06T21:30:00Z",
+    "via": "Claude",
+    "note": "Graphic-led posting: added PostTip, PostCompare, PostFacts; PostProduct uses pack tiles; photo rules and content mix rewritten."
+  }
+}

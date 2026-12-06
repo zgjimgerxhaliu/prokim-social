@@ -1,0 +1,53 @@
+<!-- @dsCard group="Brand" height=640 width=1200 subtitle="Horizontal lockup on the three grounds, and the profile-photo mark" -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap">
+<style>
+  body { padding: 24px; background: var(--background); }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .panel { height: 220px; border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border); }
+  .paper { background: var(--surface); color: var(--foreground); }
+  .ink { background: var(--background); color: var(--foreground); }
+  .kraftp { background: var(--kraft); color: var(--on-kraft); border-color: var(--kraft); }
+  .cap { margin: 12px 0 0; font-size: 14px; line-height: 1.3; color: var(--muted-foreground); }
+  .avatars { display: flex; gap: 48px; align-items: flex-end; margin-top: 40px; }
+  .av { border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid var(--border); }
+  .av.big { width: 200px; height: 200px; }
+  .av.small { width: 88px; height: 88px; }
+  .av.ink { background: var(--background); color: var(--foreground); }
+  .av.paper { background: var(--surface); color: var(--foreground); }
+  .av.kraftp { background: var(--kraft); color: var(--on-kraft); border-color: var(--kraft); }
+  .label { font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-foreground); margin: 0 0 16px; }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div>
+      <div class="panel paper"><span class="lockup" style="--m:96px" role="img" aria-label="Inxhiniering Prokim"><span class="mark"></span><span class="name"><span class="top">PROKIM</span><span class="bottom">Inxhiniering</span></span></span></div>
+      <p class="cap">Paper: foreground on surface. Default on light grounds.</p>
+    </div>
+    <div>
+      <div class="panel ink" data-theme="dark"><span class="lockup" style="--m:96px" role="img" aria-label="Inxhiniering Prokim"><span class="mark"></span><span class="name"><span class="top">PROKIM</span><span class="bottom">Inxhiniering</span></span></span></div>
+      <p class="cap">Ink: foreground (paper white) on the black ground.</p>
+    </div>
+    <div>
+      <div class="panel kraftp"><span class="lockup" style="--m:96px" role="img" aria-label="Inxhiniering Prokim"><span class="mark"></span><span class="name"><span class="top">PROKIM</span><span class="bottom">Inxhiniering</span></span></span></div>
+      <p class="cap">Kraft: on-kraft ink, never white.</p>
+    </div>
+  </div>
+
+  <div class="avatars">
+    <div>
+      <p class="label">Profile photo, circle crop</p>
+      <div style="display:flex; gap:32px; align-items:flex-end;">
+        <div class="av big ink" data-theme="dark"><span class="mark" style="--m:112px"></span></div>
+        <div class="av big kraftp"><span class="mark" style="--m:112px"></span></div>
+        <div class="av small ink" data-theme="dark"><span class="mark" style="--m:50px"></span></div>
+      </div>
+    </div>
+    <p class="cap" style="max-width:320px; margin:0 0 8px;">Use the mark alone, centred at 56% of the circle, for Instagram, Facebook, WhatsApp Business and Viber. The wordmark is never used in a circle.</p>
+  </div>
+</body>
+</html>
